@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "repo": "Carla",
+  "updatedAt": "2026-12-11T18:19:08Z",
+  "items": [
+    {
+      "type": "video",
+      "src": "carla_simulation_timelapse.mp4",
+      "poster": "carla_simulation_timelapse.poster.webp",
+      "title": "CARLA Autonomous Traffic & Scenario Simulation",
+      "width": 1280,
+      "height": 720,
+      "duration": 5.0,
+      "hasAudio": false
+    },
+    {
+      "type": "image",
+      "src": "carla_scene_frame.webp",
+      "title": "CARLA Sensor Camera Simulation Frame",
+      "width": 1280,
+      "height": 720
+    }
+  ]
+}
