@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repo": "Carla",
-  "updatedAt": "2026-12-11T18:19:08Z",
+  "updatedAt": "2026-12-26T17:45:00Z",
   "items": [
     {
       "type": "video",
@@ -12,13 +12,6 @@
       "height": 720,
       "duration": 5.0,
       "hasAudio": false
-    },
-    {
-      "type": "image",
-      "src": "carla_scene_frame.webp",
-      "title": "CARLA Sensor Camera Simulation Frame",
-      "width": 1280,
-      "height": 720
     }
   ]
 }
